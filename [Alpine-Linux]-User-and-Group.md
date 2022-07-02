@@ -17,7 +17,7 @@
 
 `$ cat /etc/passwd | grep vmail`
 ***
-`vmail:x:5000:5000:vmail:/var/mail/domains:/sbin/nologin`
+`vmail:x:5000:5000:vmail:/var/mail:/sbin/nologin`
 ***
 
 # Add a user to a group
