@@ -13,7 +13,11 @@
 
 `$ apk add shadow`
 
+`$ mkdir /var/vmail`
+
 `$ usermod -g 5000 -u 5000 -d /var/vmail vmail`
+
+`$ chown -R vmail:vmail /var/vmail`
 
 `$ cat /etc/passwd | grep vmail`
 ***
