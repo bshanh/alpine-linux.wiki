@@ -21,3 +21,5 @@
 # Add a user to a group
 
 `$ addgroup vmail vmail`
+
+`$ cat /etc/group | grep vmail`
