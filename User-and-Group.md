@@ -10,4 +10,8 @@
 
 # Modify existing user named vmail
 `$ apk add shadow`
-$ 
+`$ usermod -g 5000 -u 5000 vmail`
+`$ cat /etc/passwd | grep vmail`
+***
+
+vmail:x:5000:5000:vmail:/var/mail/domains:/sbin/nologin
