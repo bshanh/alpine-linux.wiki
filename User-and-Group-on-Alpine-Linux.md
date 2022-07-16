@@ -29,3 +29,9 @@
 `$ addgroup vmail vmail`
 
 `$ cat /etc/group | grep vmail`
+
+# Show last logins
+
+`# apk add util-linux-login`
+
+`# last`
